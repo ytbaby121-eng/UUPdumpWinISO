@@ -1,5 +1,5 @@
 @echo off
-:: Generated on 2026-02-13 11:21:14 GMT
+:: Generated on 2026-12-26 08:24:31 GMT
 
 :: Proxy configuration
 :: If you need to configure a proxy to be able to connect to the internet,
@@ -52,7 +52,7 @@ SETLOCAL DISABLEDELAYEDEXPANSION
 goto :EOF
 
 :START_PROCESS
-title 26340.10280_amd64_zh-cn_professional_core_653a665f download
+title 26340.10280_amd64_zh-cn_professional_653a665f download
 
 set "aria2=files\aria2c.exe"
 set "a7z=files\7zr.exe"
@@ -99,7 +99,7 @@ echo.
 
 :DOWNLOAD_UUPS
 echo Retrieving aria2 script for the UUP set...
-"%aria2%" --no-conf --async-dns=false --console-log-level=warn --log-level=info --log="aria2_download.log" -o"%aria2Script%" --allow-overwrite=true --auto-file-renaming=false "https://uupdump.net/get.php?id=653a665f-96db-4abc-ab43-145e8a59be0d&pack=zh-cn&edition=professional&edition=core&aria2=2"
+"%aria2%" --no-conf --async-dns=false --console-log-level=warn --log-level=info --log="aria2_download.log" -o"%aria2Script%" --allow-overwrite=true --auto-file-renaming=false "https://uupdump.net/get.php?id=653a665f-96db-4abc-ab43-145e8a59be0d&pack=zh-cn&edition=professional&aria2=2"
 if %ERRORLEVEL% GTR 0 call :DOWNLOAD_ERROR & exit /b 1
 echo.
 
